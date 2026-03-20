@@ -2,7 +2,7 @@
 
 ### Parce que Firebase joue le rôle de fournisseur d'identité : c'est lui qui reçoit, hache et stocke les mots de passe de façon sécurisée. L'application ne manipule jamais le mot de passe en clair — elle reçoit uniquement un token JWT confirmant que l'utilisateur est authentifié. En cas de fuite de la base de données de l'application, aucun mot de passe n'est compromis.
 
-##L’utilisateur existe-t-il dans l’application ou chez le fournisseur ?
+## L’utilisateur existe-t-il dans l’application ou chez le fournisseur ?
 
 ### Chez le fournisseur (Firebase). L'application ne possède aucune base d'utilisateurs propre — elle interroge Firebase qui lui répond avec un token ou une erreur. L'application ne "connaît" l'utilisateur que via ce token.
 
